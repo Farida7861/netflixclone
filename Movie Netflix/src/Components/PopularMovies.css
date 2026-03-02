@@ -1,0 +1,91 @@
+/* Popular Movies Section */
+.popular-movies {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.movie-details-box {
+  display: flex;
+  flex-direction: column;
+  background-color: #0a1931;
+  color: rgb(47, 34, 142);
+  border-radius: 12px;
+  padding: 20px;
+  width: 90%;
+  max-width: 900px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.movie-top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #0f3460;
+  border-radius: 10px;
+}
+
+.details {
+  flex: 1;
+  text-align: left;
+  max-width: 500px;
+}
+
+.details h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.details p {
+  font-size: 1em;
+  margin: 8px 0;
+}
+
+.movie-image-large {
+  width: 300px;
+  height: 400px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cast-section {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px solid #1b1b2f;
+}
+
+.cast-section h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.cast-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.cast-card {
+  min-width: 140px;
+  text-align: center;
+  background-color: black;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.cast-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cast-card p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: white;
+  font-weight: bold;
+}

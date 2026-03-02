@@ -1,0 +1,58 @@
+/* Cast Section */
+.cast-section {
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.cast-list {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.cast-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 180px;
+  height: 250px;
+  background-color: #bb4fd0;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.cast-card:hover {
+  transform: scale(1.05);
+}
+
+.cast-image {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.cast-card p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ccafaf;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.movie-title {
+  font-size: 1rem;
+  align-items: center;
+  color: #fff;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+  margin-top: 5px;
+  text-align: center;
+}

@@ -1,0 +1,78 @@
+/* Navbar Styles */
+.nano {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #14181c;
+  padding: 12px 30px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Logo */
+.nano-logo {
+  color: rgb(199, 167, 167);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Navigation Links */
+.nano-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nano-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nano-link:hover {
+  color: #f39c12;
+}
+
+/* Search Bar */
+.nano-search {
+  display: flex;
+  align-items: center;
+  background: #d5dfef;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.nano-input {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+.nano-input::placeholder {
+  color: #b0b3b8;
+}
+
+.nano-button {
+  padding: 6px 12px;
+  background-color: #f39c12;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nano-button:hover {
+  background-color: #e67e22;
+}
